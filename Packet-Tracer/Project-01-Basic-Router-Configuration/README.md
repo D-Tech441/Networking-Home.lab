@@ -119,5 +119,4 @@ Understood how a router forwards traffic between directly connected networks and
 **Author:** Networking & IT Support Engineer  
 **Portfolio:** Networking Home Labs  
 **Project:** 01
-**Author:** Networking & IT Support Engineer  
-**Portfolio:** Networking Home Labs
+

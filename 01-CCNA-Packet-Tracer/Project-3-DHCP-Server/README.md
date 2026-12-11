@@ -24,7 +24,7 @@ Configure a Cisco 2911 router as a DHCP server to automatically assign IP addres
 
 **Topology Screenshot:**
 
-[Insert Packet Tracer topology screenshot]
+
 
 # 3. IP Addressing Plan
 

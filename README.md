@@ -206,7 +206,7 @@ Before moving to advanced networking, try answering these questions:
 
 ## 9. Learning Roadmap
 
-After understanding these fundamentals, continue with the projects.
+After understanding these fundamentals, continue with the projects CCNA-Packet-Tracer-Projects.
 
 
 ## 10. Conclusion
